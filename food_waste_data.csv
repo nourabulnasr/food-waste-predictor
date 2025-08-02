@@ -1,0 +1,181 @@
+date,weekday,no_of_students,menu_type,food_prepared_kg,food_leftover_kg
+2023-01-01,Sunday,202,Fast Food,235.44,43.5
+2023-01-02,Monday,448,Meat,509.21,93.8
+2023-01-03,Tuesday,370,Meat,507.66,157.84
+2023-01-04,Wednesday,206,Meat,236.78,35.28
+2023-01-05,Thursday,171,Meat,212.97,42.7
+2023-01-06,Friday,288,Rice,331.34,61.75
+2023-01-07,Saturday,120,Pasta,152.09,39.17
+2023-01-08,Sunday,202,Rice,237.16,41.16
+2023-01-09,Monday,221,Rice,290.32,87.83
+2023-01-10,Tuesday,314,Meat,348.51,56.8
+2023-01-11,Wednesday,430,Fast Food,554.83,126.07
+2023-01-12,Thursday,187,Meat,236.72,64.74
+2023-01-13,Friday,472,Meat,530.65,92.04
+2023-01-14,Saturday,199,Fast Food,246.98,45.21
+2023-01-15,Sunday,459,Rice,559.82,107.03
+2023-01-16,Monday,251,Fast Food,314.37,72.89
+2023-01-17,Tuesday,230,Pasta,312.23,101.32
+2023-01-18,Wednesday,249,Meat,334.37,96.83
+2023-01-19,Thursday,408,Fast Food,460.57,57.14
+2023-01-20,Friday,357,Rice,482.42,124.65
+2023-01-21,Saturday,443,Meat,585.01,186.41
+2023-01-22,Sunday,393,Meat,459.25,100.65
+2023-01-23,Monday,485,Vegetarian,676.41,215.16
+2023-01-24,Tuesday,291,Meat,397.15,132.27
+2023-01-25,Wednesday,376,Fast Food,445.06,80.87
+2023-01-26,Thursday,260,Pasta,317.55,61.0
+2023-01-27,Friday,413,Fast Food,559.73,152.65
+2023-01-28,Saturday,121,Pasta,154.18,46.29
+2023-01-29,Sunday,352,Pasta,486.48,130.48
+2023-01-30,Monday,335,Meat,417.3,95.31
+2023-01-31,Tuesday,444,Fast Food,620.86,213.43
+2023-02-01,Wednesday,148,Rice,170.74,30.2
+2023-02-02,Thursday,158,Pasta,209.07,57.57
+2023-02-03,Friday,269,Vegetarian,336.96,68.31
+2023-02-04,Saturday,287,Pasta,337.26,61.98
+2023-02-05,Sunday,370,Fast Food,507.58,160.57
+2023-02-06,Monday,289,Rice,348.25,73.76
+2023-02-07,Tuesday,274,Meat,320.32,62.02
+2023-02-08,Wednesday,150,Meat,190.74,35.3
+2023-02-09,Thursday,463,Fast Food,632.02,179.48
+2023-02-10,Friday,154,Fast Food,213.43,80.33
+2023-02-11,Saturday,343,Fast Food,478.18,174.62
+2023-02-12,Sunday,419,Meat,499.33,113.67
+2023-02-13,Monday,230,Fast Food,278.72,53.89
+2023-02-14,Tuesday,406,Rice,549.43,140.53
+2023-02-15,Wednesday,234,Meat,275.24,64.68
+2023-02-16,Thursday,120,Rice,143.61,27.52
+2023-02-17,Friday,428,Vegetarian,541.78,140.25
+2023-02-18,Saturday,266,Fast Food,326.1,76.22
+2023-02-19,Sunday,373,Rice,410.88,52.74
+2023-02-20,Monday,487,Rice,564.08,119.55
+2023-02-21,Tuesday,188,Fast Food,256.81,86.45
+2023-02-22,Wednesday,415,Fast Food,528.57,130.87
+2023-02-23,Thursday,113,Meat,129.56,22.77
+2023-02-24,Friday,341,Fast Food,460.92,126.46
+2023-02-25,Saturday,364,Pasta,436.07,68.93
+2023-02-26,Sunday,445,Meat,525.75,88.35
+2023-02-27,Monday,152,Meat,176.06,32.25
+2023-02-28,Tuesday,485,Fast Food,635.28,185.53
+2023-03-01,Wednesday,439,Fast Food,580.89,164.82
+2023-03-02,Thursday,191,Fast Food,220.66,56.12
+2023-03-03,Friday,466,Vegetarian,520.74,55.3
+2023-03-04,Saturday,363,Fast Food,447.47,112.99
+2023-03-05,Sunday,134,Fast Food,168.17,41.66
+2023-03-06,Monday,305,Meat,375.36,79.03
+2023-03-07,Tuesday,180,Pasta,206.57,39.44
+2023-03-08,Wednesday,149,Rice,179.18,42.31
+2023-03-09,Thursday,459,Rice,639.78,215.61
+2023-03-10,Friday,487,Vegetarian,538.21,59.99
+2023-03-11,Saturday,101,Fast Food,125.18,33.2
+2023-03-12,Sunday,489,Vegetarian,544.95,56.82
+2023-03-13,Monday,153,Vegetarian,169.0,19.64
+2023-03-14,Tuesday,205,Vegetarian,256.31,65.62
+2023-03-15,Wednesday,359,Meat,496.56,147.28
+2023-03-16,Thursday,409,Rice,556.31,165.22
+2023-03-17,Friday,290,Meat,368.88,109.32
+2023-03-18,Saturday,317,Meat,425.85,120.22
+2023-03-19,Sunday,143,Pasta,185.25,55.83
+2023-03-20,Monday,261,Pasta,308.55,65.96
+2023-03-21,Tuesday,301,Fast Food,386.93,105.34
+2023-03-22,Wednesday,369,Meat,478.49,126.54
+2023-03-23,Thursday,450,Rice,530.19,109.28
+2023-03-24,Friday,403,Rice,527.07,152.58
+2023-03-25,Saturday,370,Meat,467.82,118.76
+2023-03-26,Sunday,314,Fast Food,398.95,95.19
+2023-03-27,Monday,351,Meat,412.43,78.06
+2023-03-28,Tuesday,289,Meat,393.08,120.56
+2023-03-29,Wednesday,395,Fast Food,522.18,151.71
+2023-03-30,Thursday,312,Vegetarian,378.56,68.8
+2023-03-31,Friday,307,Pasta,365.11,85.36
+2023-04-01,Saturday,336,Meat,374.99,38.33
+2023-04-02,Sunday,437,Vegetarian,606.14,188.18
+2023-04-03,Monday,466,Vegetarian,580.06,143.3
+2023-04-04,Tuesday,152,Pasta,176.9,36.43
+2023-04-05,Wednesday,379,Vegetarian,505.73,161.96
+2023-04-06,Thursday,316,Fast Food,414.51,107.88
+2023-04-07,Friday,351,Fast Food,458.55,113.55
+2023-04-08,Saturday,287,Vegetarian,352.39,88.0
+2023-04-09,Sunday,479,Rice,583.9,110.3
+2023-04-10,Monday,140,Vegetarian,163.8,23.78
+2023-04-11,Tuesday,256,Pasta,347.89,96.4
+2023-04-12,Wednesday,114,Rice,145.64,38.11
+2023-04-13,Thursday,400,Vegetarian,524.98,153.11
+2023-04-14,Friday,164,Vegetarian,192.64,35.22
+2023-04-15,Saturday,444,Rice,546.27,142.62
+2023-04-16,Sunday,426,Pasta,563.3,137.64
+2023-04-17,Monday,108,Fast Food,145.46,34.7
+2023-04-18,Tuesday,443,Pasta,540.49,124.43
+2023-04-19,Wednesday,228,Vegetarian,256.47,46.02
+2023-04-20,Thursday,235,Fast Food,327.44,101.44
+2023-04-21,Friday,162,Fast Food,193.88,51.6
+2023-04-22,Saturday,238,Rice,267.19,43.7
+2023-04-23,Sunday,180,Rice,209.71,49.59
+2023-04-24,Monday,491,Pasta,674.92,182.44
+2023-04-25,Tuesday,262,Rice,292.75,45.07
+2023-04-26,Wednesday,388,Rice,446.55,68.57
+2023-04-27,Thursday,478,Fast Food,581.48,136.32
+2023-04-28,Friday,360,Pasta,424.07,77.07
+2023-04-29,Saturday,330,Rice,366.2,68.61
+2023-04-30,Sunday,140,Rice,165.38,30.05
+2023-05-01,Monday,127,Fast Food,142.6,24.78
+2023-05-02,Tuesday,234,Pasta,321.93,100.74
+2023-05-03,Wednesday,300,Meat,408.9,120.8
+2023-05-04,Thursday,427,Rice,569.31,158.65
+2023-05-05,Friday,367,Vegetarian,512.18,164.97
+2023-05-06,Saturday,132,Fast Food,178.03,58.9
+2023-05-07,Sunday,147,Vegetarian,164.5,32.75
+2023-05-08,Monday,161,Rice,202.91,43.51
+2023-05-09,Tuesday,315,Fast Food,432.79,135.48
+2023-05-10,Wednesday,392,Fast Food,475.64,117.45
+2023-05-11,Thursday,198,Rice,229.98,42.44
+2023-05-12,Friday,271,Rice,369.5,101.73
+2023-05-13,Saturday,459,Pasta,511.36,85.92
+2023-05-14,Sunday,313,Rice,389.02,79.16
+2023-05-15,Monday,134,Vegetarian,159.77,30.3
+2023-05-16,Tuesday,326,Vegetarian,405.55,105.15
+2023-05-17,Wednesday,200,Fast Food,267.08,75.31
+2023-05-18,Thursday,230,Vegetarian,294.96,73.56
+2023-05-19,Friday,356,Meat,450.85,129.02
+2023-05-20,Saturday,104,Rice,128.47,33.99
+2023-05-21,Sunday,317,Meat,377.04,79.98
+2023-05-22,Monday,354,Pasta,438.18,93.0
+2023-05-23,Tuesday,497,Rice,661.35,211.39
+2023-05-24,Wednesday,458,Rice,551.53,127.35
+2023-05-25,Thursday,382,Vegetarian,486.63,118.91
+2023-05-26,Friday,492,Pasta,627.51,175.18
+2023-05-27,Saturday,306,Rice,400.65,115.97
+2023-05-28,Sunday,114,Pasta,155.3,55.2
+2023-05-29,Monday,445,Fast Food,619.41,195.2
+2023-05-30,Tuesday,141,Rice,169.7,35.25
+2023-05-31,Wednesday,479,Vegetarian,531.47,63.36
+2023-06-01,Thursday,278,Fast Food,380.38,129.16
+2023-06-02,Friday,162,Vegetarian,194.24,43.03
+2023-06-03,Saturday,451,Vegetarian,589.16,155.68
+2023-06-04,Sunday,330,Vegetarian,378.54,70.0
+2023-06-05,Monday,340,Pasta,474.6,146.48
+2023-06-06,Tuesday,151,Vegetarian,207.96,69.45
+2023-06-07,Wednesday,195,Meat,256.65,87.92
+2023-06-08,Thursday,487,Rice,557.28,116.84
+2023-06-09,Friday,321,Pasta,425.29,137.77
+2023-06-10,Saturday,330,Meat,448.85,135.81
+2023-06-11,Sunday,336,Pasta,443.93,134.27
+2023-06-12,Monday,242,Vegetarian,307.14,69.38
+2023-06-13,Tuesday,270,Rice,315.89,59.26
+2023-06-14,Wednesday,128,Pasta,159.0,37.76
+2023-06-15,Thursday,135,Rice,172.16,51.58
+2023-06-16,Friday,112,Meat,141.94,24.53
+2023-06-17,Saturday,259,Meat,311.12,60.06
+2023-06-18,Sunday,426,Rice,546.25,142.04
+2023-06-19,Monday,286,Fast Food,394.71,136.99
+2023-06-20,Tuesday,342,Pasta,399.32,84.97
+2023-06-21,Wednesday,185,Rice,208.38,26.76
+2023-06-22,Thursday,383,Pasta,427.69,51.6
+2023-06-23,Friday,165,Pasta,226.91,82.86
+2023-06-24,Saturday,269,Pasta,374.59,123.37
+2023-06-25,Sunday,144,Meat,189.44,54.97
+2023-06-26,Monday,161,Pasta,200.12,37.17
+2023-06-27,Tuesday,233,Vegetarian,307.76,88.91
+2023-06-28,Wednesday,383,Fast Food,502.56,128.52
+2023-06-29,Thursday,127,Pasta,175.21,52.46
